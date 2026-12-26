@@ -5,7 +5,7 @@ for i in range(1, 6):
     marks.append(float(input(f"Marks for subject {i} (out of 100): ")))
  
 total = sum(marks)
-average = total / 5
+average = round(total / 5,2)
 
 if average >= 90:
     grade = "O"
